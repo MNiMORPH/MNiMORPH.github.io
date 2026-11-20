@@ -46,7 +46,16 @@ faculty:
     btn_label: "About"
     btn_class: "btn--inverse"
 
-researchers: []
+researchers:
+  - image_path: /assets/images/headshots/MeiAbraham_IMG_3177.jpg
+    alt: "Mei Abraham"
+    title: "Mei Abraham"
+    excerpt: "**Researcher**<br/>
+              **University of Minnesota**<br/>
+              Undergraduate: University of Minnesota (2026)<br/>
+              *Outreach materials for wetland restoration*<br/>
+              abrah760 [at] umn [dot] edu
+              "
 
 grads:
   - image_path: /assets/images/headshots/iscen2022.jpg
@@ -140,15 +149,6 @@ grads:
               "
 
 undergrads:
-  - image_path: /assets/images/headshots/MeiAbraham_IMG_3177.jpg
-    alt: "Mei Abraham"
-    title: "Mei Abraham"
-    excerpt: "**Undergraduate Researcher**<br/>
-              **University of Minnesota**<br/>
-              *Channel and floodplain geomorphology*<br/>
-              *Soil and carbon dynamics*<br/>
-              abrah760 [at] umn [dot] edu
-              "
   - image_path: /assets/images/headshots/blank.jpg
     alt: "Leah Olson"
     title: "Leah Olson"
@@ -281,11 +281,9 @@ animals:
 
 {% include feature_row id="faculty" %}
 
-{% comment %} No current postdocs, researchers, or staff; restore when there are.
 ## Postdocs, Researchers, and Staff
 
 {% include feature_row id="researchers" %}
-{% endcomment %}
 
 ## Graduate Students
 
