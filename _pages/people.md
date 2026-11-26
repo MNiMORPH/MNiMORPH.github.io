@@ -52,7 +52,7 @@ researchers:
     title: "Mei Abraham"
     excerpt: "**Researcher**<br/>
               **University of Minnesota**<br/>
-              Undergraduate: University of Minnesota (2026)<br/>
+              B.S. 2026 University of Minnesota (Environmental Geosciences)<br/>
               *Outreach materials for wetland restoration*<br/>
               abrah760 [at] umn [dot] edu
               "
