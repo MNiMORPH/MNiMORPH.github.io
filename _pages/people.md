@@ -443,7 +443,7 @@ animals:
 
 #### Ricky Mataitis (2018–2020, MNSU Mankato)
 * **MS, 2020** (Minnesota State)
-* Distribution, Geomorphology and Significance of Sand Stringers in west-central Wisconsin and southern Minnesota, USA.
+* Geomorphology and Chronology of Sand Stringer Deposition Beyond the Ice Margin: Southeastern Minnesota and Western Wisconsin, USA
 * ***Now:*** [Jacobs Engineering](http://jacobs.com/)
 
 #### Kira Kuehl (2017–2020, MNSU Mankato)
