@@ -363,7 +363,7 @@ animals:
 
 #### Jayda Rowen (2023–2026, MNSU Mankato)
 **MS 2026**
-* Camas Prairie geomorphology and glacial Lake Missoula drainage
+* Revisiting the Megaflood-Scale Bedforms in Glacial Lake Missoula, Camas Prairie, Montana, USA: Geochronology, Morphology, and Sedimentary Structure
 
 #### Naomi Schulberg (2023–2025, UMN)
 **PhD Student** (Advisor: Prof. Daniel Griffin)
@@ -377,17 +377,17 @@ animals:
 
 #### Madie Laaksonen (2023–2025, MNSU Mankato)
 **MS 2025**
-* Deglacial evolution of the Brule Spillway and Lake Superior
+* Geochronology and Geomorphology of the Brule Spillway of Glacial Lake Duluth
 * Quaternary geology and geomorphology
 
 #### Hunter Delikowski (2022--2024, MNSU Mankato)
 **MS 2024**
-* Geomorphic evolution of the St. Croix River valley
+* Post-glacial Landscape Evolution of the Lower St. Croix River Valley: The Enigma of Glacial Lake Grantsburg, the Osceola Bench, and the St. Croix Dells
 * Quaternary geochronology
 
 #### Abi Fischer (2022--2024, MNSU Mankato)
 **MS 2024**
-* Geomorphology of glacial outburst floods
+* Geomorphology, Sedimentology, and Depositional Chronology of the Christmas Dunes and their Implications for Proglacial Lake Drainage in the Lake Superior Basin
 * Quaternary geochronology
 
 #### Shanti Penprase (2018--2024, UMN)
