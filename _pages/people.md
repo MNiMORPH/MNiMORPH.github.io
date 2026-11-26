@@ -379,16 +379,19 @@ animals:
 **MS 2025**
 * Geochronology and Geomorphology of the Brule Spillway of Glacial Lake Duluth
 * Quaternary geology and geomorphology
+* ***Now:*** [Assistant Professor of Geography, Minnesota State University, Mankato](https://hss.mnsu.edu/academic-programs/geography/faculty-and-staff/)
 
 #### Hunter Delikowski (2022--2024, MNSU Mankato)
 **MS 2024**
 * Post-glacial Landscape Evolution of the Lower St. Croix River Valley: The Enigma of Glacial Lake Grantsburg, the Osceola Bench, and the St. Croix Dells
 * Quaternary geochronology
+* ***Now:*** Geophysics, Schnabel Engineering
 
 #### Abi Fischer (2022--2024, MNSU Mankato)
 **MS 2024**
 * Geomorphology, Sedimentology, and Depositional Chronology of the Christmas Dunes and their Implications for Proglacial Lake Drainage in the Lake Superior Basin
 * Quaternary geochronology
+* ***Now:*** Instructor, Madison Area Technical College
 
 #### Shanti Penprase (2018--2024, UMN)
 **PhD 2024**
