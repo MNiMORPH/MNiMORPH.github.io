@@ -517,7 +517,7 @@ animals:
 #### Elise Palecek (2026, UMN)
 * Bedrock-river erosion (with Dr. Jessica Marggraf)
 
-#### Henry England (2024–2026, MNSU Mankato)
+#### Henry England (2024–2025, MNSU Mankato)
 * Geoarcheology, anthropogenic geomorphology
 * Soil science and soil magnetism
 
