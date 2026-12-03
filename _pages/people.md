@@ -437,7 +437,7 @@ animals:
 #### Owen Lott (2019–2021, MNSU Mankato)
 * **MS, 2021** (Minnesota State; co-advised with Bryce Hoppie)
 * Comparative Analysis of Water Quality Monitoring Procedures in Small Minnesota Lake Systems, Bass Lake Watershed, South-Central Minnesota
-<!-- * ***Now:*** []() -->
+* ***Now:*** Johnson Outdoors
 
 #### Leah Nelson (2018–2021, UMN)
 **MS, 2021** (UMN; co-advised with primary advisor Crystal Ng)
