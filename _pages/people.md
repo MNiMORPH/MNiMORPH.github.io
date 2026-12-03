@@ -101,7 +101,7 @@ grads:
     excerpt: "**M.S. Student**<br/>
               **Minnesota State University, Mankato**<br>
               B.S. 2023 University of Wisconsin, La Crosse<br>
-              *Fluvial geomorphology, stream-channel dynamics*<br>
+              *Whitewater River flood conveyance and channel geometry (non-thesis M.S.)*<br>
               emma.trettin [at] mnsu [dot] edu
               "
   - image_path: /assets/images/headshots/blank.jpg
