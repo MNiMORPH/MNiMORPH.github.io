@@ -127,7 +127,7 @@ grads:
     title: "Neil Hurner"
     excerpt: "**M.S. Student**<br/>
               **Minnesota State University, Mankato**<br>
-              Undergraduate: Minnesota State University, Mankato<br>
+              B.S. 2026 Minnesota State University, Mankato<br>
               *Minnesota River valley terraces, GPR, geochronology*<br>
               neil [dot] hurner [at] mnsu [dot] edu
               "
