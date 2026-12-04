@@ -156,7 +156,6 @@ We use these approaches together to reconstruct past landscapes and environments
 
 ### Additional Relevant Publications
 
-* Dalton, A. S., M. Margold, C. R. Stokes, L. Tarasov, A. S. Dyke, and 66 others, including P. H. Larson (2020), An updated radiocarbon-based ice margin chronology for the last deglaciation of the North American Ice Sheet Complex, Quaternary Science Reviews, 234, 106223, [doi:10.1016/j.quascirev.2020.106223](https://doi.org/10.1016/j.quascirev.2020.106223).
 * Monteleone, K., E. J. Dixon, and A. D. Wickert (2013), [Lost Worlds: A predictive model to locate submerged archaeological sites in SE Alaska, USA](https://www.researchgate.net/publication/271212907_Lost_Worlds_A_predictive_model_to_locate_submerged_archaeological_sites_in_SE_Alaska_USA), in Archaeology in the Digital Era: Volume II. e-Papers from the 40th Conference on Computer Applications and Quantitative Methods in Archaeology, Southampton, 26-29 March 2012, edited by G. Earl, T. Sly, A. Chrysanthi, P. Murrieta-Flores, C. Papadopoulos, I. Romanowska, and D. Wheatley, pp. 678–693, Amsterdam University Press, ISBN:9789089646637.
 
 
