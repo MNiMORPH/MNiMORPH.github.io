@@ -157,13 +157,6 @@ undergrads:
               *Rapidan Dam and the Blue Earth River*<br/>
               leah [dot] olson [dot] 2 [at] mnsu [dot] edu
               "
-  - image_path: /assets/images/headshots/blank.jpg
-    alt: "Taozhu Zhou"
-    title: "Taozhu Zhou"
-    excerpt: "**Undergraduate Researcher**<br/>
-              **University of Minnesota**<br/>
-              *Volcanology*<br/>
-              "
 
 visitors:
   - image_path: /assets/images/headshots/EricBarefoot_480p.png
